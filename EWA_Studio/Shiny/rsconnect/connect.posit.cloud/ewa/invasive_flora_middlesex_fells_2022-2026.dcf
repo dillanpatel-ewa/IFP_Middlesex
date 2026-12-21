@@ -1,0 +1,13 @@
+name: invasive_flora_middlesex_fells_2022-2026
+title: Invasive_Flora_Middlesex_Fells_2022-2026
+username: ewa
+account: ewa
+server: connect.posit.cloud
+hostUrl: https://api.connect.posit.cloud/v1
+appId: 01a15b70-003a-d0bb-befc-7a74bb7ca8c9
+bundleId:
+url: https://connect.posit.cloud/ewa/content/01a15b70-003a-d0bb-befc-7a74bb7ca8c9
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
+ignoredFiles: GISapp.R
