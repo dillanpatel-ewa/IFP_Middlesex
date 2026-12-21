@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "locale": "en_US",
+  "platform": "4.5.1",
+  "metadata": {
+    "appmode": "static",
+    "primary_rmd": null,
+    "primary_html": "EWA_Studio/Fells_Hex_Map.html",
+    "content_category": null,
+    "has_parameters": false
+  },
+  "packages": null,
+  "files": {
+    "EWA_Studio/.RData": {
+      "checksum": "d0b7a85ea0bf1bfd56665a430af14d19"
+    },
+    "EWA_Studio/.RDataTmp": {
+      "checksum": "4afa16094f9befb96d9a84edad69ad42"
+    },
+    "EWA_Studio/Fells_Hex_Map.html": {
+      "checksum": "6f2196ef2294de4e0ab1b214e2902c9a"
+    },
+    "EWA_Studio/hex_obs_fells.rds": {
+      "checksum": "4a6f02ce9c22df4245c3624f52a34f2b"
+    },
+    "EWA_Studio/Shiny/.RData": {
+      "checksum": "009815a516e08bc46499857f34006488"
+    },
+    "EWA_Studio/Shiny/App.R": {
+      "checksum": "6a219c9def38bd5284069751c00abe58"
+    },
+    "EWA_Studio/Shiny/GISapp.R": {
+      "checksum": "b3e359d029cfc69475fd19f46ff426f8"
+    },
+    "EWA_Studio/Shiny/hex_obs_fells.rds": {
+      "checksum": "739e38c52b69000a32d967ad219c0370"
+    },
+    "README.md": {
+      "checksum": "46da1b640bb60f1c6f552ca3f5600fe3"
+    }
+  },
+  "users": null
+}
