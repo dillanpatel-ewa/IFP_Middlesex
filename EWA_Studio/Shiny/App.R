@@ -14,7 +14,6 @@ library(leaflet)
 library(shiny)
 library(shinyWidgets)
 library(purrr)
-library(rsconnect)
 library(RCurl)
 
 hex_obs_fells <- readRDS("hex_obs_fells.rds")
