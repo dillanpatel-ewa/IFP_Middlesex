@@ -16,6 +16,9 @@ library(shinyWidgets)
 library(purrr)
 library(RCurl)
 
+#save packages
+writeManifest()
+
 hex_obs_fells <- readRDS("hex_obs_fells.rds")
 
 species_list <- unique(hex_obs_fells$Species)
